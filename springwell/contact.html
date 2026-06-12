@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Springwell Somatics</title>
+  <meta name="description" content="Get in touch with Michelle at Springwell Somatics to book a session or ask a question.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 500px;
+    }
+    .contact-left {
+      padding: 60px 48px;
+      border-right: 0.5px solid rgba(0,0,0,0.09);
+    }
+    .contact-left h2 {
+      font-size: 32px;
+      font-weight: 300;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .contact-left p {
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.85;
+      color: var(--muted);
+      margin-bottom: 14px;
+      max-width: 380px;
+    }
+    .contact-detail {
+      margin-top: 32px;
+      font-family: var(--sans);
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 2;
+    }
+    .contact-detail a {
+      color: var(--green);
+      border-bottom: 0.5px solid var(--green);
+      padding-bottom: 1px;
+    }
+    .contact-right {
+      padding: 60px 48px;
+    }
+    .form-group {
+      margin-bottom: 22px;
+    }
+    label {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #aaa;
+      margin-bottom: 8px;
+    }
+    input, textarea, select {
+      width: 100%;
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 300;
+      color: var(--ink);
+      background: #fff;
+      border: 0.5px solid rgba(0,0,0,0.2);
+      padding: 12px 14px;
+      outline: none;
+      transition: border-color 0.2s;
+      border-radius: 0;
+      -webkit-appearance: none;
+    }
+    input:focus, textarea:focus, select:focus {
+      border-color: var(--green);
+    }
+    textarea { height: 130px; resize: vertical; }
+    .submit-btn {
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 13px 32px;
+      border: 0.5px solid var(--green);
+      color: var(--green);
+      background: none;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      margin-top: 6px;
+    }
+    .submit-btn:hover { background: var(--green); color: #fff; }
+    @media (max-width: 768px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .contact-left { border-right: none; border-bottom: 0.5px solid rgba(0,0,0,0.09); padding: 40px 24px; }
+      .contact-right { padding: 40px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo-lockup">
+      <svg width="34" height="34" viewBox="0 0 100 100">
+        <circle cx="38" cy="38" r="28" fill="none" stroke="#c0392b" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="62" cy="38" r="28" fill="none" stroke="#1e6e35" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="50" cy="58" r="28" fill="none" stroke="#c9870a" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="50" cy="46" r="40" fill="none" stroke="#2d6e3e" stroke-width="1.7" opacity="0.65"/>
+        <circle cx="50" cy="46" r="5" fill="#f5e6c8" opacity="0.5"/>
+        <circle cx="50" cy="46" r="2.2" fill="#d4900a" opacity="0.95"/>
+      </svg>
+      <div class="logo-text">
+        <span class="script">Springwell</span>
+        <span class="sub">Somatics</span>
+      </div>
+    </div>
+  </div>
+  <nav>
+    <a href="about.html" class="red">About</a>
+    <a href="sessions.html" class="green">Work with me</a>
+    <a href="sessions.html" class="amber">Sessions</a>
+    <a href="contact.html" class="neutral">Contact</a>
+    <a href="contact.html" class="book">Book a session</a>
+  </nav>
+</header>
+
+<div class="contact-layout">
+  <div class="contact-left">
+    <p class="section-label">Get in touch</p>
+    <h2>Let's talk about<br>where you are</h2>
+    <p>If you're curious about working with Michelle, the best place to start is a free 20-minute introductory call — a chance to talk about what's brought you here and whether working together feels right.</p>
+    <p>No commitment, no pressure. Just a conversation.</p>
+    <p>You're also welcome to send a message if you have questions first.</p>
+    <div class="contact-detail">
+      <div>Sessions are held online, via video call</div>
+      <div>Dartmoor, Devon &nbsp;·&nbsp; Available internationally</div>
+    </div>
+  </div>
+  <div class="contact-right">
+    <p class="section-label">Send a message</p>
+    <form action="#" method="POST">
+      <div class="form-group">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" placeholder="How shall Michelle address you?"/>
+      </div>
+      <div class="form-group">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com"/>
+      </div>
+      <div class="form-group">
+        <label for="reason">What brings you here?</label>
+        <select id="reason" name="reason">
+          <option value="" disabled selected>Choose one…</option>
+          <option>I'd like to book an introductory call</option>
+          <option>I have some questions first</option>
+          <option>I'm not sure yet — just reaching out</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Anything you'd like to share</label>
+        <textarea id="message" name="message" placeholder="As much or as little as you'd like…"></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Send message</button>
+    </form>
+  </div>
+</div>
+
+<!-- NATURE STRIP -->
+<div class="nature-strip" style="height:180px;">
+  <img src="images/garden.jpg" alt="Flowering garden in Devon" style="object-position: center 50%;"/>
+</div>
+
+<footer>
+  <span class="script">Springwell Somatics</span>
+  <p>Online &nbsp;·&nbsp; Dartmoor, Devon</p>
+</footer>
+
+</body>
+</html>

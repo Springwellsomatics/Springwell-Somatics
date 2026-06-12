@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sessions — Springwell Somatics</title>
+  <meta name="description" content="Work with Michelle — one-to-one online sessions drawing on Alexander Technique, depth coaching, EFT, breathwork and somatic awareness.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .sessions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 20px;
+      margin-top: 8px;
+    }
+    .session-card {
+      padding: 28px;
+      border: 0.5px solid rgba(0,0,0,0.09);
+    }
+    .session-card .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      opacity: 0.6;
+      margin-bottom: 14px;
+    }
+    .session-card h3 {
+      font-size: 20px;
+      font-weight: 300;
+      font-style: italic;
+      margin-bottom: 10px;
+    }
+    .session-card p {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+    .pricing-block {
+      background: #f9f6f1;
+      padding: 40px 48px;
+      border-top: 0.5px solid rgba(0,0,0,0.08);
+      border-bottom: 0.5px solid rgba(0,0,0,0.08);
+    }
+    .pricing-block h2 {
+      font-size: 28px;
+      font-weight: 300;
+      font-style: italic;
+      margin-bottom: 24px;
+    }
+    .pricing-rows { max-width: 480px; }
+    .pricing-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 14px 0;
+      border-bottom: 0.5px solid rgba(0,0,0,0.08);
+      font-family: var(--sans);
+    }
+    .pricing-row:last-child { border-bottom: none; }
+    .pricing-row .label { font-size: 14px; font-weight: 300; color: var(--muted); }
+    .pricing-row .price { font-size: 18px; font-weight: 300; color: var(--ink); font-family: var(--serif); }
+    .pricing-note {
+      margin-top: 20px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 300;
+      color: #aaa;
+      font-style: italic;
+    }
+    .book-block {
+      padding: 52px 48px;
+      text-align: center;
+    }
+    .book-block h2 {
+      font-size: 32px;
+      font-weight: 300;
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .book-block p {
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 420px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.8;
+    }
+    @media (max-width: 768px) {
+      .sessions-grid { grid-template-columns: 1fr; }
+      .pricing-block, .book-block { padding: 36px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <div class="logo-lockup">
+      <svg width="34" height="34" viewBox="0 0 100 100">
+        <circle cx="38" cy="38" r="28" fill="none" stroke="#c0392b" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="62" cy="38" r="28" fill="none" stroke="#1e6e35" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="50" cy="58" r="28" fill="none" stroke="#c9870a" stroke-width="1.4" opacity="0.5"/>
+        <circle cx="50" cy="46" r="40" fill="none" stroke="#2d6e3e" stroke-width="1.7" opacity="0.65"/>
+        <circle cx="50" cy="46" r="5" fill="#f5e6c8" opacity="0.5"/>
+        <circle cx="50" cy="46" r="2.2" fill="#d4900a" opacity="0.95"/>
+      </svg>
+      <div class="logo-text">
+        <span class="script">Springwell</span>
+        <span class="sub">Somatics</span>
+      </div>
+    </div>
+  </div>
+  <nav>
+    <a href="about.html" class="red">About</a>
+    <a href="sessions.html" class="green">Work with me</a>
+    <a href="sessions.html" class="amber">Sessions</a>
+    <a href="contact.html" class="neutral">Contact</a>
+    <a href="contact.html" class="book">Book a session</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Work with<br>Michelle</h1>
+    <p>All sessions are held online, one to one. Each one is different — responsive to you, to what's present, and to what the moment calls for.</p>
+    <a href="contact.html" class="btn">Get in touch</a>
+  </div>
+  <div class="hero-photo">
+    <img src="images/michelle.jpg" alt="Michelle in a forest, arms open wide"/>
+  </div>
+</section>
+
+<!-- TOOLS & OFFERINGS -->
+<section class="section">
+  <p class="section-label">Tools &amp; offerings</p>
+  <div class="sessions-grid">
+
+    <div class="session-card">
+      <div class="dot" style="background:#c0392b;"></div>
+      <h3 style="color:#c0392b;">Alexander Technique &amp; somatic awareness</h3>
+      <p>The foundation of Michelle's practice. Learning to notice the habitual patterns the body has built around life's difficulties — and how, with gentle sustained attention, they begin to release. Not fixing. Noticing. And from noticing, freedom.</p>
+    </div>
+
+    <div class="session-card">
+      <div class="dot" style="background:#1e6e35;"></div>
+      <h3 style="color:#1e6e35;">Depth coaching &amp; talking it through</h3>
+      <p>Sometimes the most powerful thing is being truly heard — and then being guided to hear yourself. Michelle has an extraordinary ability to follow a thread through complex human situations, helping you find clarity, language, and movement where there was none.</p>
+    </div>
+
+    <div class="session-card">
+      <div class="dot" style="background:#c9870a;"></div>
+      <h3 style="color:#c9870a;">Faster EFT (Emotional Freedom Technique)</h3>
+      <p>A powerful tapping-based approach that works directly with the nervous system to shift emotional charge around memories, beliefs and stuck patterns — often remarkably quickly. Michelle uses it with precision and care, integrated into the wider flow of the session.</p>
+    </div>
+
+    <div class="session-card">
+      <div class="dot" style="background:#c0392b;"></div>
+      <h3 style="color:#c0392b;">Parts work &amp; Jungian depth psychology</h3>
+      <p>Drawing on the understanding that we are not one self but many — parts that protect, parts that carry old pain, parts that hold our unlived potential. This work meets each part with curiosity and respect, inviting the whole system toward integration.</p>
+    </div>
+
+    <div class="session-card">
+      <div class="dot" style="background:#1e6e35;"></div>
+      <h3 style="color:#1e6e35;">Burning — breathwork &amp; embodied movement</h3>
+      <p>Michelle's own practice. A somatic process of following the breath inward and downward, then upward — gently opening the spine, releasing the bracing the body has learned, and inviting something freer to emerge. The opposite of collapse. The opposite of holding on. A returning.</p>
+    </div>
+
+    <div class="session-card">
+      <div class="dot" style="background:#c9870a;"></div>
+      <h3 style="color:#c9870a;">Shamanic awareness &amp; the unseen</h3>
+      <p>Woven quietly through the work where it is called for — an ability to hold ceremony, ancestral knowing, and the dimensions of experience that live beyond the purely psychological. For those who sense there is more to their story than the mind alone can reach.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- NATURE STRIP -->
+<div class="nature-strip" style="height:190px;">
+  <img src="images/garden.jpg" alt="Flowering garden in Devon" style="object-position: center 40%;"/>
+</div>
+
+<!-- PRICING -->
+<div class="pricing-block">
+  <p class="section-label">Sessions &amp; pricing</p>
+  <h2>Investing in yourself</h2>
+  <div class="pricing-rows">
+    <div class="pricing-row">
+      <span class="label">Single session (60 mins)</span>
+      <span class="price">£[TBC]</span>
+    </div>
+    <div class="pricing-row">
+      <span class="label">Block of 4 sessions</span>
+      <span class="price">£[TBC]</span>
+    </div>
+    <div class="pricing-row">
+      <span class="label">Introductory call (20 mins)</span>
+      <span class="price">Free</span>
+    </div>
+  </div>
+  <p class="pricing-note">Sliding scale available — please get in touch if cost is a barrier.</p>
+</div>
+
+<!-- BOOK -->
+<div class="book-block">
+  <h2>Ready to begin?</h2>
+  <p>Start with a free 20-minute introductory call — a chance to talk about where you are, what you're carrying, and whether working together feels right.</p>
+  <a href="contact.html" class="btn">Book an introductory call</a>
+</div>
+
+<footer>
+  <span class="script">Springwell Somatics</span>
+  <p>Online &nbsp;·&nbsp; Dartmoor, Devon</p>
+</footer>
+
+</body>
+</html>
